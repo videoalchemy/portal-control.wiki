@@ -4,7 +4,7 @@ ________________________
 
 ####project overview:
 - Portal Control is an interactive video installation where implicate order and computational feedback emerge from the individual and collective behaviors of participants.
-- Designed for PORTAL, held at the Chabot Space and Science Center, Oakland, CA - Mar2015
+- Designed for PORTAL at the Chabot Space and Science Center, Oakland, CA - Mar2015
 
 ####dev docs
 - [Main repo for portal-control]
