@@ -6,6 +6,14 @@ ________________________
 - Portal Control is an interactive video installation where implicate order and computational feedback emerge from the individual and collective behaviors of participants.
 - Designed for PORTAL at the Chabot Space and Science Center, Oakland, CA - Mar2015
 
+####TODO:
+- [ ] review AR Sandbox explanation of Kinect projector alignment
+- [ ] complete lab setup
+- [ ] build mockup of kinect / projector
+- [ ] solve alignment problem
+- [ ] use objects in depth map to create polygon
+- [ ] add feedback layer
+_______________________
 ####dev docs
 - [Main repo for portal-control]
 - [[Tech Spec]] - the hardcoded specifications
