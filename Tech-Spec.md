@@ -31,9 +31,15 @@ ____________________
 - address:
 - contact:
 - staging area:
-- install location:
 - restrictions:
-
+- install details:
+     - [ ] get setup specs from Peter Tjeerdsma peter@petert.net
+     - [ ] what's the screen resolution for both projectors?
+     - [ ] throw dimensions? and footprint 
+     - [ ] are the projectors on separate signals?
+     - [ ] how far is the computer location from the installation
+     - [ ] where with the kinect be mounted?  close enought to computers?
+     - [ ] can the Kinect go overheadh
 
 ____________________
 ####gear list
