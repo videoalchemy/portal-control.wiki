@@ -4,16 +4,6 @@ ____________________________
 
 ####Project Overview
 
-_______________________________
-####The nomenclature of Portal Control
-#####user-vertex shape
-#####user-vertex image
-#####recursion mask:  
-- blocks portions of a feedback loop with shapes derived from the pixel values of reference images.  For example, if brightness > 200, then feedback loops persist for that pixel region, otherwise, feedback is blocked.
-  
-#####user-vertex flow map: 
-- determine direction of vectors in flow field using pixel values from a reference image.  For example, depth map greyscale value of 0-255 maps to vector angle of 0-2PI radians, such that particles move left at lowest depth and right at highest depth. 
-
 
 ___________________________
 ####Spec list by release
@@ -51,3 +41,14 @@ ___________________________
      - the particle system inherets a its behavoior from the blob.
 
 - fractal tree branching algorithm shiffman covers in NOC about efficient way of handling recursion, may be helpful when handling entire arrays of sprites, each array contains the passing of time as told by a series of single images sorted chronologically.  A looping series of pgraphics? 
+
+
+_______________________________
+####The nomenclature of Portal Control
+#####user-vertex shape
+#####user-vertex image
+#####recursion mask:  
+- blocks portions of a feedback loop with shapes derived from the pixel values of reference images.  For example, if brightness > 200, then feedback loops persist for that pixel region, otherwise, feedback is blocked.
+  
+#####user-vertex flow map: 
+- determine direction of vectors in flow field using pixel values from a reference image.  For example, depth map greyscale value of 0-255 maps to vector angle of 0-2PI radians, such that particles move left at lowest depth and right at highest depth. 
