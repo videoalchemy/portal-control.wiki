@@ -30,3 +30,6 @@ ___________________________
 - user-vertex-image follows the center of mass of user-vertex-shape
      - use easing to calc motion (simple method)
      - use Newton's laws to calc motion, where center of mass from user-vertex-shape is attractor and (width/2, height/2) of user-vertex-image is the attracted body
+
+#####Future Release - a receptacle for potential
+- Area of user-vertex-shape controls affects size of user-vertex-image
