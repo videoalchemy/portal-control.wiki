@@ -14,7 +14,8 @@ ________________________
      - [gear list](tech-spec#gear-list)
      - [libraries under consideration](tech-spec#libraries-under-consideration) 
 - [[Feature Spec]] - Nifty!  What does it do?
-     - [[project overview]]
+     - [project overview](feature-spec#project-overview)
+     - [nomenclature](feature-spec#the-nomenclature-of-portal-control)
      - [[v1.0.0]] - minimum viable product
      - [[future release]] - a receptacle for potential features 
 - [mockups and sketches]
