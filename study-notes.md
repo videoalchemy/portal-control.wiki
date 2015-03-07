@@ -3,7 +3,7 @@ _________________________________
 
 ####Contained herein:
 
-{anchor:myAnchor}
+[anchor:myAnchor]
 
 [#myAnchor]
 
