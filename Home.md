@@ -6,7 +6,6 @@ ________________________
 
 ####dev docs
 - [Main repo for portal-control]
-- [Main repo README]
 - [[Requirements]] - the hardcoded specifications (ie, onsite dimensions, required gear, projector resolution)
 - [[Feature Spec]] - by release
      - [[v1.0.0]] - minimum viable product
