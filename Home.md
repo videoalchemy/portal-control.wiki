@@ -41,7 +41,7 @@ _______________________
      - [PGraphics](study-notes#pgraphics)
      - [Kinect/Projector Alignment and Calibration](study-notes#Kinect-and-Projector-Alignment-and-Calibration)
      - [git tags](study-notes#git-tags)
-- [problem sets](https://github.com/VideoAlchemy/portal-control/tree/master/problem-sets) - link to the problem set directory in the main repo
+- [problem sets](study-notes#problem-sets)
 
 
 
