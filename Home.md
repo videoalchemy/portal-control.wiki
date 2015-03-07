@@ -28,8 +28,8 @@ ________________________
 - [tutorials list](study-notes#tutorials-list)
 - [topics in detail](study-notes#topics-in-detail)
      - [PGraphics](study-notes#pgraphics)
-     - [[Kinect/Projector Alignment and Calibration]]
-     - [[git tags]]
+     - [Kinect/Projector Alignment and Calibration](study-notes#Kinect-and-Projector-Alignment-and-Calibration)
+     - [git tags](study-notes#git-tags)
 - [problem sets](https://github.com/VideoAlchemy/portal-control/tree/master/problem-sets) - link to the problem set directory in the main repo
 
 
