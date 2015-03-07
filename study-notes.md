@@ -4,7 +4,7 @@ _________________________________
 
 ####related projects
 
-#####AR Sandbox
+#####[AR Sandbox]
 
 ___________________________
 ####tutorials list
@@ -18,4 +18,8 @@ ___________________
 
 #####Kinect and Projector Alignment
 
+
+____________________
+
+[AR Sandbox]:http://idav.ucdavis.edu/~okreylos/ResDev/SARndbox/Instructions.html
 
