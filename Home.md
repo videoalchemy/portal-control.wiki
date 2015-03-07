@@ -14,8 +14,14 @@ ________________________
 - [mockups and sketches]
 
 ####ref
-- [[Similar Projects]] - links and descriptions of related projects
-- [[Notes and Examples]]
+- [[study notes]]
+     - [[PGraphics]]
+     - [[Kinect/Projector Alignment and Calibration]]
+     - [[git tags]]
+- [problem sets] - link to the problem set directory in the main repo
+- [[tutorials]]
+
+- [[Similar Projects]] - links and descriptions
 
 
 
