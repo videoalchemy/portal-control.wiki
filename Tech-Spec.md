@@ -7,6 +7,10 @@ ___________
 #####design doc
 - What's the game plan?  How will this work?
 
+- STEPS: (via Z)
+     - Most important document is a **short list of the business requirements.** 
+     - Next is choosing an **appropriate metaphor** that captures the essence of what it is you are doing. 
+     - Then **build a minimal live system** with important components in place. Do you have a prototype you can reuse?
 
 #####primary tools and algorithms
 - Processing programming language
