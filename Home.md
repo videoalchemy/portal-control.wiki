@@ -22,8 +22,8 @@ ________________________
 ####ref
 - [[study notes]]
      - [releated projects](study-notes#related-projects) - listed with links and short descriptions
-     - [tutorials list]
-     - [[PGraphics]]
+     - [tutorials list](study-notes#tutorials-list)
+     - [PGraphics](study-notes#pgraphics)
      - [[Kinect/Projector Alignment and Calibration]]
      - [[git tags]]
 - [problem sets] - link to the problem set directory in the main repo
