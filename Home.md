@@ -13,7 +13,7 @@ ________________________
      - [on-site details](tech-spec#on-site-details)
      - [gear list](tech-spec#gear-list)
      - [libraries under consideration](tech-spec#libraries-under-consideration) 
-- [[Feature Spec]] - by release
+- [[Feature Spec]] - Nifty!  What does it do?
      - [[project overview]]
      - [[v1.0.0]] - minimum viable product
      - [[future release]] - a receptacle for potential features 
