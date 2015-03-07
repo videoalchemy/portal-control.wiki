@@ -1,3 +1,4 @@
 [[home]]  
-[[Tech Spec]]  
+[[Tech Spec]]
+[[Feature Spec]]  
 [[study notes]]
