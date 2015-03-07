@@ -22,12 +22,12 @@ ________________________
 
 ####ref
 - [[study notes]]
+     - [[tutorials list]]
      - [[PGraphics]]
      - [[Kinect/Projector Alignment and Calibration]]
      - [[git tags]]
 - [problem sets] - link to the problem set directory in the main repo
-- [[tutorials]]
-- [[Similar Projects]] - links and descriptions
+- [[releated projects]] - links and descriptions
 
 
 
