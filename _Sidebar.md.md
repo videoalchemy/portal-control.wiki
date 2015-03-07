@@ -1,4 +1,5 @@
 [[home]]  
 [[Tech Spec]]  
 [[Feature Spec]]  
-[[study notes]]
+[[study notes]]  
+- [[Kinect Alignment]]
