@@ -8,6 +8,7 @@ ________________________
 
 ________________________
 ####TODO:
+- [ ] tag v0.2.0 upon completion
 - [ ] review AR Sandbox explanation of Kinect projector alignment
 - [ ] complete lab setup
 - [ ] build mockup of kinect / projector
