@@ -15,3 +15,9 @@ _________________________
 
 #####Kinect Hacking
 - [Kinect Hacking site from UC Davis researchers] - great resource
+
+#####Kinect alignment
+- according to the AR Sandbox guys: The Kinect camera should be aligned such that its field-of-view exactly matches the sandbox as well. This is most easily achieved by mounting the Kinect vertically above the center of the sandbox, orienting it straight down, and then **fine-tuning its position and orientation** while observing its depth image in the RawKinectViewer application.
+
+
+
