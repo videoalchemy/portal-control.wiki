@@ -4,7 +4,8 @@ ___________
 
 ####tech strategy 
 
-#####game plan
+#####design doc
+- What's the game plan?  How will this work?
 
 #####primary tools and algorithms
 - Processing programming language
