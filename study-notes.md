@@ -19,10 +19,39 @@ ___________________________
 ___________________
 ####topics in detail
 
+#####Git Tags
+- create tag  
+```git tag v1.0.0```    
+- list tags  
+```git tag```  
+- delete tag  
+```git tag -d v1.0.0```  
+- push tags from CLI  
+```git push --tags```  
+- source: [Git Tip of the Week: Tags](http://alblue.bandlem.com/2011/04/git-tip-of-week-tags.html)
+
+
+
 #####PGraphics
+- [Using PGraphics as layers in Processng] - PGraphcis to layer objects, drawy behind objects without worrying about the function's order in draw
+- PGraphcis in action
+```
+// 0. Declare the variable with Pgraphics type
+PGraphics layer01;
+PGraphics layer02;
+
+// 1. declare the variable using PGraphics data type
+layer01 = createGraphics(width, height);
+layer02 = createGraphics(width, height);
+
+// 3. Use drawing functions on the variable 
+layer01.beginDraw();
+layer01.ellipse(x,y,z,a);
+layer01.endDraw();
+```
 
 #####Kinect and Projector Alignment
-
+- The [AR Sandbox] project from UC Davis provides install instructions and along with procedures for Kinect/projector alignment.
 
 ____________________________
 ####problem sets
