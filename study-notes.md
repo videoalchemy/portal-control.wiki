@@ -87,4 +87,4 @@ ____________________
 
 [AR Sandbox]:http://idav.ucdavis.edu/~okreylos/ResDev/SARndbox/Instructions.html
 
-[Kinect Hacking site from UC Davis researchers](http://idav.ucdavis.edu/~okreylos/ResDev/Kinect/index.html)
+[Kinect Hacking site from UC Davis researchers]:http://idav.ucdavis.edu/~okreylos/ResDev/Kinect/index.html
