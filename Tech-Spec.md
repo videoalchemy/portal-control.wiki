@@ -40,7 +40,7 @@ ____________________
 _____________________
 ####libraries under consideration
 - SimpleOpenNI
-- [openCV] - a Processing Library for the OpenCV computer vision library by GregBorstein
+- [openCV] - a Processing Library for computer vision by GregBorstein
 - [Keystone] - video projection mapping library for Processing
 - [Blobscanner] - blob detection and analysis
 - [Kinect Projector Toolkit] - Gene Kogan's library for aligning a projector and a Kinect
