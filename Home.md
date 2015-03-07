@@ -21,7 +21,8 @@ ________________________
 
 ####ref
 - [[study notes]]
-     - [releated projects](#study-notes#related-projects) - listed with links and short descriptions
+     - [releated projects](https://github.com/VideoAlchemy/portal-control/wiki/study-notes#related-projects) - listed with links and short descriptions
+https://github.com/VideoAlchemy/portal-control/wiki/study-notes#related-projects
      - [tutorials list](#study notes)
      - [[PGraphics]]
      - [[Kinect/Projector Alignment and Calibration]]
