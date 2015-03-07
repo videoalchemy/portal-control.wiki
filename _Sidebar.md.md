@@ -2,4 +2,4 @@
 [[Tech Spec]]  
 [[Feature Spec]]  
 [[study notes]]  
-- [[Kinect Alignment]]
+[[Kinect Alignment]]
