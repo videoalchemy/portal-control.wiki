@@ -52,6 +52,7 @@ layer01.endDraw();
 
 ####Kinect and Projector Alignment and Calibration
 - The [AR Sandbox] project from UC Davis provides install instructions and along with procedures for Kinect/projector alignment.
+
 #####the Projector
 - Ideally, the projector should have a short throw length and a native 4:3 aspect ratio to match the field-of-view of the Kinect camera. 
 - The projector's native resolution is secondary; XGA (1024x768 pixels) is sufficient, as the sandbox overall's resolution is limited by the Kinect camera's 640x480 pixels. 
