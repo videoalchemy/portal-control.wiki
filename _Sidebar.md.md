@@ -1,1 +1,2 @@
 [[home]]
+[[study notes]]
