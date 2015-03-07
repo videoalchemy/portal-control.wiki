@@ -18,10 +18,14 @@ ___________
 - flow field
      - to control particle movement and/or to use as in conjuction with the feedback loop somehow (tentative)
 
+____________________
 ####on-site details
 
 
+____________________
 ####gear list
+- screens, projectors, kinect, computer, cables, and software
 
 
-####Libraries and dependencies -
+_____________________
+####Language, libraries and dependencies
