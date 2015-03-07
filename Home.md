@@ -22,7 +22,7 @@ ________________________
 ####ref
 - [[study notes]]
      - [[releated projects]] - listed with links and short descriptions
-     - tutorials list|#study notes
+     - [tutorials list](#study notes)
      - [[PGraphics]]
      - [[Kinect/Projector Alignment and Calibration]]
      - [[git tags]]
