@@ -21,7 +21,7 @@ ________________________
 
 ####ref
 - [[study notes]]
-     - [releated projects](#related projects) - listed with links and short descriptions
+     - [releated projects](#study notes/related projects) - listed with links and short descriptions
      - [tutorials list](#study notes)
      - [[PGraphics]]
      - [[Kinect/Projector Alignment and Calibration]]
