@@ -24,6 +24,22 @@ ___________________
 #####Kinect and Projector Alignment
 
 
+
+####problem sets
+#####image processing
+- [x] create processsing sketches for icm shiffman practice 15.0-15.9
+- [ ] 15.0 Intro to images
+- [ ] 15.1 Animate an Image
+- [ ] 15.2 Array of Images
+- [ ] 15.3 the Pixel Array
+- [ ] 15.4 Image processing with Pixels
+- [ ] 15.5 Pixel Neighbors
+- [ ] 15.6 Painting with pixels
+- [ ] 15.7 Capture and Live Video
+- [ ] 15.8 Movie Objects and displaying vids
+- [ ] 15.9 Intro to Computer Vision
+
+#####flow fields
 ____________________
 
 [AR Sandbox]:http://idav.ucdavis.edu/~okreylos/ResDev/SARndbox/Instructions.html
