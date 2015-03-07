@@ -7,6 +7,8 @@ ___________
 #####game plan
 
 #####primary tools and algorithms
+- Processing programming language
+- Mad Mapper? depends on solution for projector/kinect alignment
 - buffer (off-screen image)
 - Kinect / Projector alignment
 - closest point tracking using the kinect
@@ -36,7 +38,13 @@ ____________________
 
 
 _____________________
-####Language, libraries and dependencies
-- Processing
+####libraries under consideration
 - SimpleOpenNI
+- [openCV] - a Processing Library for the OpenCV computer vision library by GregBorstein
+- [Keystone] - video projection mapping library for Processing
+- [Blobscanner] - blob detection and analysis
+- [Kinect Projector Toolkit] - Gene Kogan's library for aligning a projector and a Kinect
+- [SurfaceMapper] - enables the projection of textures on multiple surfaceds
+
+
 - OpenCV
