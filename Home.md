@@ -3,10 +3,17 @@
 ________________________
 
 ####project overview:
+- Portal Control is an interactive video installation where implicate order and computational feedback emerge from the individual and collective behaviors of participants.
+- Designed for PORTAL, held at the Chabot Space and Science Center, Oakland, CA - Mar2015
 
 ####dev docs
 - [Main repo for portal-control]
-- [[Requirements]] - the hardcoded specifications (ie, onsite dimensions, required gear, projector resolution)
+- [[Tech Spec]] - the hardcoded specifications (ie, onsite dimensions, required gear, projector resolution).
+     - [[Tech strategy]] - how does this thing work?
+     - [[site details]]
+     - [[gear list]]
+     - [[Processing Libraries]] - 
+     - [[other dependencies]]
 - [[Feature Spec]] - by release
      - [[v1.0.0]] - minimum viable product
      - [[Future Release]] - a receptacle for potential features 
@@ -19,7 +26,6 @@ ________________________
      - [[git tags]]
 - [problem sets] - link to the problem set directory in the main repo
 - [[tutorials]]
-
 - [[Similar Projects]] - links and descriptions
 
 
