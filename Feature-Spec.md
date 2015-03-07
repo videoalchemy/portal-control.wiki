@@ -13,6 +13,13 @@ ___________________________
 - [x] readme
 - [x] release tags in git
 
+#####0.2.0 - requirements phase
+- [x] requirements
+- [x] overview metaphor
+- [x] general research
+- [x] list features
+
+
 #####v1.0.0 - minimum viable product
 - align Kinect and projector
 - track users and project at their location
