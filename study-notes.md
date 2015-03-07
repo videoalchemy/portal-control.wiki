@@ -3,12 +3,6 @@ _________________________________
 
 ####Contained herein:
 
-[anchor:myAnchor]
-
-[#myAnchor]
-
-[Jump to Anchor|#myAnchor]
-
 _________________
 #####AR Sandbox
 
