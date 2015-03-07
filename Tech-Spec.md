@@ -50,7 +50,6 @@ _____________________
 ___________________________
 [openCV]:https://github.com/atduskgreg/opencv-processing
 [keystone]:http://keystonep5.sourceforge.net/
-http://www.ixagon.se/surfacemapper/
 [Blobscanner]:https://sites.google.com/site/blobscanner/home/
 [Kinect Projector Toolkit]:http://www.genekogan.com/works/kinect-projector-toolkit.html
 [SurfaceMapper]:http://www.ixagon.se/surfacemapper/
