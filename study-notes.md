@@ -52,7 +52,7 @@ layer01.endDraw();
 
 ####Kinect and Projector Alignment and Calibration
 - The [AR Sandbox] project from UC Davis provides install instructions and along with procedures for Kinect/projector alignment.
-- [AR Sandbox - Instructions]:http://idav.ucdavis.edu/~okreylos/ResDev/SARndbox/Instructions.html
+- [AR Sandbox - Instructions]
 
 #####the Projector
 - Ideally, the projector should have a short throw length and a native 4:3 aspect ratio to match the field-of-view of the Kinect camera. 
