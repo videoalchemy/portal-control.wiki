@@ -49,6 +49,7 @@ _____________________
 - [SurfaceMapper] - enables the projection of textures on multiple surfaceds
 
 
+____________________________
 ####tech notes
 #####2015-01-19: from zoran
 - Opportunity to build interactive installation at Chabot Space and Science Center in March is exciting. March leaves you about a month and a half to get things ready.  
