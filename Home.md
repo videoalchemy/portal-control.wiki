@@ -10,9 +10,9 @@ ________________________
 - [Main repo for portal-control]
 - [[Tech Spec]] - the hardcoded specifications
      - [design doc](tech-spec#design-doc) - what's the game plan
-     - [[site details]]
-     - [[gear list]]
-     - [[Libraries and dependencies]] - 
+     - [on-site details](tech-spec#on-site-details)
+     - [gear list](tech-spec#gear-list)
+     - [libraries under consideration](tech-spec#libraries-under-consideration) 
 - [[Feature Spec]] - by release
      - [[project overview]]
      - [[v1.0.0]] - minimum viable product
