@@ -9,11 +9,10 @@ ________________________
 ####dev docs
 - [Main repo for portal-control]
 - [[Tech Spec]] - the hardcoded specifications (ie, onsite dimensions, required gear, projector resolution).
-     - [[tech strategy]] - how does this thing work?
+     - [[tech strategy]] - what's the game plan
      - [[site details]]
      - [[gear list]]
-     - [[Processing Libraries]] - 
-     - [[other dependencies]]
+     - [[Libraries and dependencies]] - 
 - [[Feature Spec]] - by release
      - [[project overview]]
      - [[v1.0.0]] - minimum viable product
