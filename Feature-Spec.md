@@ -3,6 +3,7 @@ ____________________________
 
 
 ####Project Overview
+Portal Control is an interactive video installation where implicate order and computational feedback emerge from the individual and collective behaviors of participants.
 
 
 ___________________________
