@@ -86,7 +86,7 @@ ____________________________
 ####flow fields
 ____________________
 
-[AR Sandbox]:http://idav.ucdavis.edu/~okreylos/ResDev/SARndbox/Instructions.html
-[AR Sandbox - project site]:http://idav.ucdavis.edu/~okreylos/ResDev/SARndbox/index.html
+[AR Sandbox - Instructions]:http://idav.ucdavis.edu/~okreylos/ResDev/SARndbox/Instructions.html
+[AR Sandbox]:http://idav.ucdavis.edu/~okreylos/ResDev/SARndbox/index.html
 
 [Kinect Hacking site from UC Davis researchers]:http://idav.ucdavis.edu/~okreylos/ResDev/Kinect/index.html
