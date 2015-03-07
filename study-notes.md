@@ -6,7 +6,9 @@ _________________________________
 
 #####[AR Sandbox] 
 - install instructions including Kinect / Projector Alignment and Calibration
-- KinectPhysics polygon blob sketch in kidkinect project / ex-kinect-proj in jayjaycody github
+
+#####KinectPhysics
+- a polygon blob sketch in kidkinect project / ex-kinect-proj in jayjaycody github
 - CustomShape sketch from same directory as KinectPhysics
 
 ___________________________
