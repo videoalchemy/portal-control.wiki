@@ -19,10 +19,11 @@ ________________________
      - [[future release]] - a receptacle for potential features 
 - [mockups and sketches]
 
-####ref
-- [[study notes]]
-     - [releated projects](study-notes#related-projects) - listed with links and short descriptions
-     - [tutorials list](study-notes#tutorials-list)
+
+####[[study notes]]
+- [releated projects](study-notes#related-projects) - listed with links and short descriptions
+- [tutorials list](study-notes#tutorials-list)
+- [topics in detail](study-notes#topics-in-detail)
      - [PGraphics](study-notes#pgraphics)
      - [[Kinect/Projector Alignment and Calibration]]
      - [[git tags]]
