@@ -4,6 +4,7 @@ ____________________________
 
 ####Project Overview
 
+_______________________________
 ####The nomenclature of Portal Control
 #####user-vertex shape
 #####user-vertex image
@@ -14,6 +15,7 @@ ____________________________
 - determine direction of vectors in flow field using pixel values from a reference image.  For example, depth map greyscale value of 0-255 maps to vector angle of 0-2PI radians, such that particles move left at lowest depth and right at highest depth. 
 
 
+___________________________
 ####Spec list by release
 
 #####v1.0.0 - minimum viable product
