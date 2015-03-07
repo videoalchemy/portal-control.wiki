@@ -12,8 +12,8 @@ ___________________________
 ___________________
 ####topics in detail
 
+#####PGraphics
+
 #####Kinect and Projector Alignment
 
-
-#####PGraphics
 
