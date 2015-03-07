@@ -20,12 +20,23 @@ ___________
 
 ____________________
 ####on-site details
+- address:
+- contact:
+- staging area:
+- install location:
+- restrictions:
 
 
 ____________________
 ####gear list
-- screens, projectors, kinect, computer, cables, and software
+- screens and projectors - provided by Chabot Space and Science Center
+- Kinect - Model 1414
+- MacBookPro 
+- USB extension cables - requires further testing
 
 
 _____________________
 ####Language, libraries and dependencies
+- Processing
+- SimpleOpenNI
+- OpenCV
