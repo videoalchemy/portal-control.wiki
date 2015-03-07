@@ -50,7 +50,7 @@ layer01.ellipse(x,y,z,a);
 layer01.endDraw();
 ```
 
-#####Kinect and Projector Alignment
+#####Kinect and Projector Alignment and Calibration
 - The [AR Sandbox] project from UC Davis provides install instructions and along with procedures for Kinect/projector alignment.
 
 ____________________________
