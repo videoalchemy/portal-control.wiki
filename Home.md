@@ -16,9 +16,10 @@ ________________________
 - [[Feature Spec]] - Nifty!  What does it do?
      - [project overview](feature-spec#project-overview)
      - [nomenclature](feature-spec#the-nomenclature-of-portal-control)
-     - [v1.0.0 - minimum viable product](feature-spec#v1.0.0-minimum-viable-product)
-     - [v1.1.0 - intro to feedback](feature-spec#v1.1.0-intro-to-feedback)
-     - [[future release]] - a receptacle for potential features 
+     - [Spec list by release](feature-spec#spec-list-by-release)
+          - [v1.0.0 - minimum viable product](feature-spec#v1.0.0-minimum-viable-product)
+          - [v1.1.0 - intro to feedback](feature-spec#v1.1.0-intro-to-feedback)
+          - [future release - a receptacle for potential](feature-spec#v1.1.0-a-receptacle-for-potential)
 - [mockups and sketches]
 
 
