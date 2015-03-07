@@ -8,6 +8,11 @@ ____________________________
 ___________________________
 ####Spec list by release
 
+#####v0.1.0 - setup
+- [x] git repo
+- [x] readme
+- [x] release tags in git
+
 #####v1.0.0 - minimum viable product
 - align Kinect and projector
 - track users and project at their location
