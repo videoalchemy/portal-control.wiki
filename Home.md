@@ -20,7 +20,7 @@ ________________________
           - [v1.0.0 - minimum viable product](feature-spec#v1.0.0-minimum-viable-product)
           - [v1.1.0 - intro to feedback](feature-spec#v1.1.0-intro-to-feedback)
           - [future release - a receptacle for potential](feature-spec#v1.1.0-a-receptacle-for-potential)
-- [mockups and sketches]
+- [mockups and sketches](https://github.com/VideoAlchemy/portal-control/tree/master/images/diagrams)
 
 
 ####[[study notes]]
@@ -30,7 +30,7 @@ ________________________
      - [PGraphics](study-notes#pgraphics)
      - [[Kinect/Projector Alignment and Calibration]]
      - [[git tags]]
-- [problem sets] - link to the problem set directory in the main repo
+- [problem sets](https://github.com/VideoAlchemy/portal-control/tree/master/problem-sets) - link to the problem set directory in the main repo
 
 
 
