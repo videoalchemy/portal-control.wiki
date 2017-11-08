@@ -55,11 +55,11 @@ layer01.endDraw();
 
 
 ____________________________
-###problem sets
+### problem sets
 - [link to problem-sets repo](https://github.com/VideoAlchemy/portal-control/tree/master/problem-sets)
 
 
-####image processing
+#### image processing
 - [x] create processsing sketches for icm shiffman practice 15.0-15.9
 - [ ] 15.0 Intro to images
 - [ ] 15.1 Animate an Image
@@ -72,7 +72,7 @@ ____________________________
 - [ ] 15.8 Movie Objects and displaying vids
 - [ ] 15.9 Intro to Computer Vision
 
-####flow fields
+#### flow fields
 ____________________
 
 [AR Sandbox - Instructions]:http://idav.ucdavis.edu/~okreylos/ResDev/SARndbox/Instructions.html
