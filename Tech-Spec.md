@@ -2,9 +2,9 @@
 ___________
 
 
-####tech strategy 
+#### tech strategy 
 
-#####design doc
+##### design doc
 - What's the game plan?  How will this work?
 
 - STEPS: (via Z)
@@ -12,7 +12,7 @@ ___________
      - Next is choosing an **appropriate metaphor** that captures the essence of what it is you are doing. 
      - Then **build a minimal live system** with important components in place. Do you have a prototype you can reuse?
 
-#####primary tools and algorithms
+##### primary tools and algorithms
 - Processing programming language
 - Mad Mapper? depends on solution for projector/kinect alignment
 - buffer (off-screen image)
@@ -27,7 +27,7 @@ ___________
      - to control particle movement and/or to use as in conjuction with the feedback loop somehow (tentative)
 
 ____________________
-####on-site details
+#### on-site details
 - address:
 - contact:
 - staging area:
@@ -42,7 +42,7 @@ ____________________
      - [ ] can the Kinect go overheadh
 
 ____________________
-####gear list
+#### gear list
 - screens and projectors - provided by Chabot Space and Science Center
 - Kinect - Model 1414
 - MacBookPro 
@@ -50,7 +50,7 @@ ____________________
 
 
 _____________________
-####libraries under consideration
+#### libraries under consideration
 - SimpleOpenNI
 - [openCV] - a Processing Library for computer vision by GregBorstein
 - [Keystone] - video projection mapping library for Processing
@@ -60,8 +60,8 @@ _____________________
 
 
 ____________________________
-####tech notes
-#####2015-01-19: from zoran
+#### tech notes
+##### 2015-01-19: from zoran
 - Opportunity to build interactive installation at Chabot Space and Science Center in March is exciting. March leaves you about a month and a half to get things ready.  
 - STEPS:
      - Most important document is a **short list of the business requirements.** 
