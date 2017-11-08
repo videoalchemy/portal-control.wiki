@@ -1,13 +1,13 @@
-##portal-control wiki
+## portal-control wiki
 >doc hq for the computational feedback-loop installation, portal-control
 ________________________
 
-####project overview:
+#### project overview:
 - Portal Control is an interactive video installation where implicate order and computational feedback emerge from the individual and collective behaviors of participants.
 - Designed for PORTAL at the Chabot Space and Science Center, Oakland, CA - Mar2015
 
 ________________________
-####TODO:
+#### TODO:
 - [ ] tag v0.2.0 upon completion
 - [ ] review AR Sandbox explanation of Kinect projector alignment
 - [ ] complete lab setup
@@ -18,7 +18,7 @@ ________________________
 
 
 _______________________
-####dev docs
+#### dev docs
 - [Main repo for portal-control]
 - [[Tech Spec]] - the hardcoded specifications
      - [design doc](tech-spec#design-doc) - what's the game plan
@@ -35,7 +35,7 @@ _______________________
 - [mockups and sketches](https://github.com/VideoAlchemy/portal-control/tree/master/images/diagrams)
 
 
-####[[study notes]]
+#### [[study notes]]
 - [releated projects](study-notes#related-projects) - listed with links and short descriptions
 - [tutorials list](study-notes#tutorials-list)
 - [topics in detail](study-notes#topics-in-detail)
