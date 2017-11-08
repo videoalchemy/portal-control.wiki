@@ -2,39 +2,39 @@
 ____________________________
 
 
-####Project Overview
+#### Project Overview
 Portal Control is an interactive video installation where implicate order and computational feedback emerge from the individual and collective behaviors of participants.
 
 
 ___________________________
-####Spec list by release
+#### Spec list by release
 
-#####v0.1.0 - setup
+##### v0.1.0 - setup
 - [x] git repo
 - [x] readme
 - [x] release tags in git
 
-#####0.2.0 - requirements phase
+##### 0.2.0 - requirements phase
 - [x] requirements
 - [x] overview metaphor
 - [x] general research
 - [x] list features
 
 
-#####v1.0.0 - minimum viable product
+##### v1.0.0 - minimum viable product
 - align Kinect and projector
 - track users and project at their location
 - create emergent shapes with user locations as vertices
 - texture map Colombo & RVL images into user-vertex shape
 
-#####v1.1.0 - intro to feedback
+##### v1.1.0 - intro to feedback
 - feedback loop in user-vertex shape
 - recursion-masks block portions of feedback-layer based on pixel values from user-vertex-image
 - user-vertex-image follows the center of mass of user-vertex-shape
      - use easing to calc motion (simple method)
      - use Newton's laws to calc motion, where center of mass from user-vertex-shape is attractor and (width/2, height/2) of user-vertex-image is the attracted body
 
-#####Future Release - a receptacle for potential
+##### Future Release - a receptacle for potential
 - Area of user-vertex-shape controls affects size of user-vertex-image
 - Treat silheoutte blob (from kinect/openCV) as a sprite
      - sprites are what Shiffman uses when he attaches a png as the image for a particle syste.  This combined with an additive effect, or something similar, produces partcle systems like smoke, fire, etc.
@@ -57,14 +57,14 @@ ___________________________
 
 
 _______________________________
-####The nomenclature of Portal Control
-#####user-vertex shape
-#####user-vertex image
-#####recursion mask:  
+#### The nomenclature of Portal Control
+##### user-vertex shape
+##### user-vertex image
+##### recursion mask:  
 - blocks portions of a feedback loop with shapes derived from the pixel values of reference images.  For example, if brightness > 200, then feedback loops persist for that pixel region, otherwise, feedback is blocked.
   
-#####user-vertex flow map: 
+##### user-vertex flow map: 
 - determine direction of vectors in flow field using pixel values from a reference image.  For example, depth map greyscale value of 0-255 maps to vector angle of 0-2PI radians, such that particles move left at lowest depth and right at highest depth. 
 
-#####base-case-plane
+##### base-case-plane
 - the bottom most plane that must be masked based on depth.  remove floor
